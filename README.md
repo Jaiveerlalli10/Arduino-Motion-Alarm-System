@@ -7,7 +7,7 @@ The system uses a PIR sensor, keypad input, LCD display, and buzzer to simulate 
 
 ## 📸 Demo
 
-(Insert your video or GIF here)
+https://youtube.com/shorts/CjbCymzyflk?si=Q-plgAdImLxiH9_-
 
 ---
 
